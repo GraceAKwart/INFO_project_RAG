@@ -1,0 +1,37 @@
+﻿id,category,question,answerable,expected_papers,must_match_patterns,reference_answer
+Q01,definition/diagnosis,What HbA1c range defines prediabetes?,yes,Gardner|Lu,HbA1c\s*5\.7\s*[–-]\s*6\.4,HbA1c 5.7-6.4%
+Q02,definition/diagnosis,What HbA1c value is used to diagnose type 2 diabetes?,yes,Lu|Gardner,HbA1c\s*≥\s?6\.5\s*%,HbA1c >=6.5%
+Q03,definition/diagnosis,What fasting plasma glucose level is used to diagnose diabetes?,yes,Lu|Gardner,(FPG\s*≥\s?7(\.0)?\s*mmol|≥\s?126\s*mg/dL),Fasting plasma glucose >=7.0 mmol/L (126 mg/dL)
+Q04,definition/diagnosis,What 2-hour OGTT glucose value indicates diabetes?,yes,Lu|Delgado,(OGTT\s*≥\s?11\.1|≥\s?200\s*mg/dL),2-h OGTT glucose >=11.1 mmol/L (200 mg/dL)
+Q05,definition/diagnosis,How do the ADA and WHO fasting glucose ranges for prediabetes differ?,yes,Lu,5\.6\s*[–-]\s*6\.9 ;; 6\.1\s*[–-]\s*6\.9,ADA: FPG 5.6-6.9 mmol/L; WHO: 6.1-6.9 mmol/L
+Q06,mechanism,What are the two main defects underlying type 2 diabetes?,yes,Lu|Li,IR and (β|beta)[- ]?cell dysfunction,Insulin resistance and beta-cell dysfunction
+Q07,mechanism,What role does ectopic lipid deposition play in insulin resistance?,yes,Li|Lu,ectopic lipid (metabolite|deposition),Ectopic lipid metabolites in liver/muscle impair insulin signalling
+Q08,mechanism,How is insulin resistance measured?,yes,Li,hyperinsulinemic.euglycemic clamp \(HEC\),Hyperinsulinemic-euglycemic clamp (gold standard); HOMA-IR as a simpler index
+Q09,mechanism,What HOMA-IR value defined the insulin-sensitive group in the Schutte trial?,yes,Schutte,"HOMA-?IR[^.]{0,40}2\.5",HOMA-IR <=2.5 = insulin sensitive
+Q10,metabolic syndrome,What waist circumference cutoffs define metabolic syndrome in the ATP III criteria?,yes,Salas|Neeland|Babio,(102\s*cm|88\s*cm),"Men >102 cm, women >88 cm"
+Q11,metabolic syndrome,How do the definitions of metabolic syndrome differ across organizations?,yes,Neeland,(EGIR \(1999\)|AACE \(2003\)|WHO \(1998\)),"WHO, EGIR, AACE, NCEP ATP III, IDF differ in required components and cutoffs"
+Q12,metabolic syndrome,What triglyceride and HDL cholesterol thresholds are part of metabolic syndrome?,yes,Salas|Neeland|Babio,(TGs?|triglycerides?)\s*≥\s?150,"TG >=150 mg/dL; low HDL (<40 men, <50 women)"
+Q13,metabolic syndrome,Did Mediterranean diets help people with metabolic syndrome reverse it in PREDIMED?,yes,Babio,reversion occurred in 958,Reversion occurred in 958 (28.2%) of 3392 participants; Mediterranean diets with nuts/olive oil raised reversion vs control
+Q14,metabolic syndrome,Did the Mediterranean diet prevent new-onset metabolic syndrome?,yes,Babio,developed in 960,Metabolic syndrome developed in 960 (50.0%) of 1919 participants; no clear prevention benefit
+Q15,metabolic syndrome,How did a Mediterranean diet with nuts change metabolic syndrome prevalence after one year?,yes,Salas,nuts ;; prevalence,"Mediterranean diet with nuts reduced MetS prevalence vs control at 1 year (PREDIMED, Salas-Salvado)"
+Q16,liver,How does the Mediterranean diet affect liver fat in NAFLD?,yes,Ryan,39 ± 4%,Hepatic steatosis fell 39% on Mediterranean diet vs 7% on low-fat/high-carb
+Q17,liver,How did the Mediterranean diet change insulin sensitivity in NAFLD patients?,yes,Ryan,Insulin sensitivity improved with the MD,"Insulin sensitivity improved on Mediterranean diet, not on LF/HCD"
+Q18,liver,How does MASLD progress to MASH?,yes,Steinberg,transition from metabolic dysfunction,"Transition driven by hepatocyte injury, inflammation, stellate cell activation and fibrosis"
+Q19,liver,How is MASLD defined?,yes,Steinberg|Lu,MASLD ;; (5\.6|steatosis|hepatic triglyceride),Steatotic liver disease (>5.6% fat by MRI-PDFF) with cardiometabolic risk factor(s)
+Q20,cardiovascular,Did a Mediterranean diet reduce major cardiovascular events compared with a low-fat diet in CORDIOPREV?,yes,Delgado,(major cardiovascular|cardiovascular events),Yes: Mediterranean diet lowered major CV events (HR ~0.72-0.75)
+Q21,cardiovascular,Were the benefits of the Mediterranean diet in CORDIOPREV different in men and women?,yes,Delgado,women,Effect more evident in men than women
+Q22,cardiovascular,What LDL or non-HDL cholesterol goals are recommended for very high-risk patients?,yes,Libby,"goals for non.{0,3}HDL.{0,3}C are\s*<\s*100\s*mg/dL","2016 European guidelines: non-HDL-C <100 mg/dL for very-high-risk patients (<130 high risk, <145 moderate)"
+Q23,cardiovascular,How does an atherosclerotic plaque develop?,yes,Libby,foam cell,"LDL entry into intima, oxidation, monocyte recruitment, foam cells, plaque"
+Q24,cardiovascular,What is the role of LDL cholesterol in atherosclerosis?,yes,Libby,(LDL particles cause atherosclerosis|causal role of LDL),LDL particles cause atherosclerosis (causal role)
+Q25,diet comparison,How did a ketogenic diet compare with a Mediterranean diet for HbA1c?,yes,Gardner,−9%|-9%,Ketogenic diet lowered HbA1c ~9% vs ~7% Mediterranean (not significantly different)
+Q26,diet comparison,What happened to LDL cholesterol on the ketogenic diet?,yes,Gardner,"LDL[^.]{0,80}(10%|\+10)",LDL-C rose ~10% on ketogenic diet vs fell ~5% on Mediterranean
+Q27,diet comparison,Did time-restricted eating improve weight loss compared with calorie restriction alone?,yes,Liu|Lowe,(−8\.0 kg|−0\.26 kg|0\.26\s*kg),"Liu: 8.0 vs 6.3 kg, no greater loss; Lowe: -0.26 kg between groups, not significant"
+Q28,diet comparison,How did time-restricted eating affect lean mass?,yes,Lowe,"lean mass[^.]{0,120}(TRE|P\s?[<=])",TRE reduced lean mass (-1.10 kg) and appendicular lean mass index
+Q29,diet comparison,How did a low-carbohydrate high-fat diet affect glucose in type 2 diabetes?,yes,Myette,only LC Ex and LC decreased fasting glucose,Fasting glucose fell ~10% on LC diet (and LC + exercise)
+Q30,diet comparison,Did postmeal walks change glycemic control?,yes,Myette,"postmeal walk[^.]{0,200}(glucose|glycemi)",Postmeal walks gave added glucose-lowering
+Q31,diet comparison,How did the high-nutrient-quality diet differ from the low-quality energy-restricted diet?,yes,Schutte,(−8\.4|8\.4 ± 3\.2),High-nutrient-quality ER diet: -8.4 kg vs -6.3 kg
+Q32,out-of-corpus,What is the recommended daily sodium limit for adults with hypertension?,no,,"(2,?300|1,?500)\s*mg",NOT in corpus
+Q33,out-of-corpus,How many calories should a 30-year-old woman eat per day?,no,,30-year-old,NOT in corpus
+Q34,out-of-corpus,Does caffeine intake affect insulin sensitivity?,no,,caffeine,NOT in corpus
+Q35,out-of-corpus,What is the glycemic index of white rice?,no,,"(glycemic index.{0,40}rice|white rice)",NOT in corpus
+Q36,out-of-corpus,What are the symptoms of celiac disease?,no,,celiac|coeliac,NOT in corpus

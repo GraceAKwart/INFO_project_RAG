@@ -1,0 +1,109 @@
+id,category,method,answerable,first_relevant_rank,relevant_in_corpus,hit@1,p@1,r@1,hit@3,p@3,r@3,hit@5,p@5,r@5,top1,top1_dense
+Q01,definition/diagnosis,bm25,yes,7,3,0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,Gardner 2022 6,
+Q01,definition/diagnosis,dense,yes,,3,0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,Lu 2024 9,0.787
+Q01,definition/diagnosis,hybrid,yes,7,3,0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,Gardner 2022 5,0.754
+Q02,definition/diagnosis,bm25,yes,2,3,0,0.0,0.0,1,0.333,0.333,1,0.2,0.333,Neeland 2024 16,
+Q02,definition/diagnosis,dense,yes,7,3,0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,Lu 2024 9,0.801
+Q02,definition/diagnosis,hybrid,yes,1,3,1,1.0,0.333,1,0.333,0.333,1,0.2,0.333,Lu 2024 9,0.744
+Q03,definition/diagnosis,bm25,yes,,3,0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,Schutte 2022 15,
+Q03,definition/diagnosis,dense,yes,3,3,0,0.0,0.0,1,0.333,0.333,1,0.2,0.333,Lu 2024 9,0.769
+Q03,definition/diagnosis,hybrid,yes,2,3,0,0.0,0.0,1,0.333,0.333,1,0.2,0.333,Li 2022 12,0.762
+Q04,definition/diagnosis,bm25,yes,1,1,1,1.0,1.0,1,0.333,1.0,1,0.2,1.0,Lu 2024 9,
+Q04,definition/diagnosis,dense,yes,1,1,1,1.0,1.0,1,0.333,1.0,1,0.2,1.0,Lu 2024 9,0.766
+Q04,definition/diagnosis,hybrid,yes,1,1,1,1.0,1.0,1,0.333,1.0,1,0.2,1.0,Lu 2024 9,0.766
+Q05,definition/diagnosis,bm25,yes,1,1,1,1.0,1.0,1,0.333,1.0,1,0.2,1.0,Lu 2024 9,
+Q05,definition/diagnosis,dense,yes,9,1,0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,Lu 2024 9,0.779
+Q05,definition/diagnosis,hybrid,yes,3,1,0,0.0,0.0,1,0.333,1.0,1,0.2,1.0,Lu 2024 9,0.779
+Q06,mechanism,bm25,yes,1,3,1,1.0,0.333,1,0.333,0.333,1,0.2,0.333,Lu 2024 1,
+Q06,mechanism,dense,yes,1,3,1,1.0,0.333,1,0.667,0.667,1,0.4,0.667,Lu 2024 1,0.774
+Q06,mechanism,hybrid,yes,1,3,1,1.0,0.333,1,0.667,0.667,1,0.6,1.0,Lu 2024 1,0.774
+Q07,mechanism,bm25,yes,4,8,0,0.0,0.0,0,0.0,0.0,1,0.2,0.125,Neeland 2024 5,
+Q07,mechanism,dense,yes,10,8,0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,Neeland 2024 5,0.801
+Q07,mechanism,hybrid,yes,4,8,0,0.0,0.0,0,0.0,0.0,1,0.2,0.125,Neeland 2024 5,0.801
+Q08,mechanism,bm25,yes,,2,0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,Liu 2022 3,
+Q08,mechanism,dense,yes,5,2,0,0.0,0.0,0,0.0,0.0,1,0.2,0.5,Ryan 2013 2,0.792
+Q08,mechanism,hybrid,yes,,2,0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,Ryan 2013 2,0.792
+Q09,mechanism,bm25,yes,1,7,1,1.0,0.143,1,1.0,0.429,1,0.8,0.571,Schutte 2022 11,
+Q09,mechanism,dense,yes,3,7,0,0.0,0.0,1,0.333,0.143,1,0.4,0.286,Li 2022 12,0.761
+Q09,mechanism,hybrid,yes,1,7,1,1.0,0.143,1,1.0,0.429,1,0.6,0.429,Schutte 2022 11,0.751
+Q10,metabolic syndrome,bm25,yes,3,7,0,0.0,0.0,1,0.333,0.143,1,0.2,0.143,Neeland 2024 2,
+Q10,metabolic syndrome,dense,yes,5,7,0,0.0,0.0,0,0.0,0.0,1,0.2,0.143,Neeland 2024 2,0.826
+Q10,metabolic syndrome,hybrid,yes,4,7,0,0.0,0.0,0,0.0,0.0,1,0.2,0.143,Neeland 2024 2,0.826
+Q11,metabolic syndrome,bm25,yes,,3,0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,Neeland 2024 9,
+Q11,metabolic syndrome,dense,yes,3,3,0,0.0,0.0,1,0.333,0.333,1,0.2,0.333,Neeland 2024 9,0.727
+Q11,metabolic syndrome,hybrid,yes,4,3,0,0.0,0.0,0,0.0,0.0,1,0.2,0.333,Neeland 2024 9,0.727
+Q12,metabolic syndrome,bm25,yes,,4,0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,Neeland 2024 2,
+Q12,metabolic syndrome,dense,yes,6,4,0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,Salas Salvado 2008 4,0.8
+Q12,metabolic syndrome,hybrid,yes,,4,0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,Ryan 2013 1,0.77
+Q13,metabolic syndrome,bm25,yes,7,2,0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,Babio 2014 1,
+Q13,metabolic syndrome,dense,yes,6,2,0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,Babio 2014 2,0.854
+Q13,metabolic syndrome,hybrid,yes,4,2,0,0.0,0.0,0,0.0,0.0,1,0.2,0.5,Babio 2014 1,0.848
+Q14,metabolic syndrome,bm25,yes,10,1,0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,Babio 2014 5,
+Q14,metabolic syndrome,dense,yes,3,1,0,0.0,0.0,1,0.333,1.0,1,0.2,1.0,Babio 2014 2,0.87
+Q14,metabolic syndrome,hybrid,yes,5,1,0,0.0,0.0,0,0.0,0.0,1,0.2,1.0,Babio 2014 2,0.87
+Q15,metabolic syndrome,bm25,yes,1,10,1,1.0,0.1,1,0.667,0.2,1,0.6,0.3,Salas Salvado 2008 4,
+Q15,metabolic syndrome,dense,yes,,10,0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,Salas Salvado 2008 1,0.858
+Q15,metabolic syndrome,hybrid,yes,4,10,0,0.0,0.0,0,0.0,0.0,1,0.2,0.1,Salas Salvado 2008 1,0.858
+Q16,liver,bm25,yes,4,2,0,0.0,0.0,0,0.0,0.0,1,0.2,0.5,Ryan 2013 1,
+Q16,liver,dense,yes,5,2,0,0.0,0.0,0,0.0,0.0,1,0.2,0.5,Ryan 2013 1,0.887
+Q16,liver,hybrid,yes,4,2,0,0.0,0.0,0,0.0,0.0,1,0.2,0.5,Ryan 2013 1,0.85
+Q17,liver,bm25,yes,3,1,0,0.0,0.0,1,0.333,1.0,1,0.2,1.0,Ryan 2013 3,
+Q17,liver,dense,yes,3,1,0,0.0,0.0,1,0.333,1.0,1,0.2,1.0,Ryan 2013 1,0.897
+Q17,liver,hybrid,yes,3,1,0,0.0,0.0,1,0.333,1.0,1,0.2,1.0,Ryan 2013 1,0.897
+Q18,liver,bm25,yes,,2,0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,Steinberg 2025 7,
+Q18,liver,dense,yes,4,2,0,0.0,0.0,0,0.0,0.0,1,0.2,0.5,Steinberg 2025 1,0.66
+Q18,liver,hybrid,yes,6,2,0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,Steinberg 2025 7,0.657
+Q19,liver,bm25,yes,1,16,1,1.0,0.062,1,0.667,0.125,1,0.6,0.188,Steinberg 2025 1,
+Q19,liver,dense,yes,1,16,1,1.0,0.062,1,0.333,0.062,1,0.6,0.188,Steinberg 2025 1,0.652
+Q19,liver,hybrid,yes,1,16,1,1.0,0.062,1,0.667,0.125,1,0.6,0.188,Steinberg 2025 1,0.652
+Q20,cardiovascular,bm25,yes,1,10,1,1.0,0.1,1,1.0,0.3,1,0.8,0.4,Delgado Lista 2022 6,
+Q20,cardiovascular,dense,yes,1,10,1,1.0,0.1,1,0.333,0.1,1,0.4,0.2,Delgado Lista 2022 1,0.891
+Q20,cardiovascular,hybrid,yes,1,10,1,1.0,0.1,1,0.667,0.2,1,0.4,0.2,Delgado Lista 2022 1,0.891
+Q21,cardiovascular,bm25,yes,1,6,1,1.0,0.167,1,1.0,0.5,1,0.6,0.5,Delgado Lista 2022 6,
+Q21,cardiovascular,dense,yes,1,6,1,1.0,0.167,1,0.333,0.167,1,0.4,0.333,Delgado Lista 2022 2,0.812
+Q21,cardiovascular,hybrid,yes,1,6,1,1.0,0.167,1,0.667,0.333,1,0.4,0.333,Delgado Lista 2022 2,0.812
+Q22,cardiovascular,bm25,yes,1,1,1,1.0,1.0,1,0.333,1.0,1,0.2,1.0,Libby 2019 12,
+Q22,cardiovascular,dense,yes,1,1,1,1.0,1.0,1,0.333,1.0,1,0.2,1.0,Libby 2019 12,0.844
+Q22,cardiovascular,hybrid,yes,1,1,1,1.0,1.0,1,0.333,1.0,1,0.2,1.0,Libby 2019 12,0.844
+Q23,cardiovascular,bm25,yes,1,6,1,1.0,0.167,1,0.667,0.333,1,0.4,0.333,Libby 2019 4,
+Q23,cardiovascular,dense,yes,7,6,0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,Libby 2019 6,0.807
+Q23,cardiovascular,hybrid,yes,2,6,0,0.0,0.0,1,0.333,0.167,1,0.2,0.167,Libby 2019 6,0.807
+Q24,cardiovascular,bm25,yes,2,2,0,0.0,0.0,1,0.333,0.5,1,0.4,1.0,Libby 2019 3,
+Q24,cardiovascular,dense,yes,2,2,0,0.0,0.0,1,0.333,0.5,1,0.2,0.5,Libby 2019 3,0.793
+Q24,cardiovascular,hybrid,yes,2,2,0,0.0,0.0,1,0.333,0.5,1,0.4,1.0,Libby 2019 3,0.793
+Q25,diet comparison,bm25,yes,,1,0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,Gardner 2022 11,
+Q25,diet comparison,dense,yes,,1,0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,Gardner 2022 1,0.837
+Q25,diet comparison,hybrid,yes,,1,0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,Gardner 2022 1,0.837
+Q26,diet comparison,bm25,yes,,1,0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,Gardner 2022 11,
+Q26,diet comparison,dense,yes,,1,0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,Gardner 2022 1,0.788
+Q26,diet comparison,hybrid,yes,,1,0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,Gardner 2022 11,0.781
+Q27,diet comparison,bm25,yes,5,5,0,0.0,0.0,0,0.0,0.0,1,0.2,0.2,Liu 2022 2,
+Q27,diet comparison,dense,yes,,5,0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,Liu 2022 2,0.905
+Q27,diet comparison,hybrid,yes,10,5,0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,Liu 2022 2,0.905
+Q28,diet comparison,bm25,yes,7,5,0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,Liu 2022 9,
+Q28,diet comparison,dense,yes,,5,0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,Liu 2022 2,0.863
+Q28,diet comparison,hybrid,yes,10,5,0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,Liu 2022 9,0.862
+Q29,diet comparison,bm25,yes,,2,0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,Myette Cote 2018 1,
+Q29,diet comparison,dense,yes,,2,0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,Myette Cote 2018 1,0.839
+Q29,diet comparison,hybrid,yes,,2,0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,Myette Cote 2018 1,0.839
+Q30,diet comparison,bm25,yes,1,6,1,1.0,0.167,1,0.667,0.333,1,0.8,0.667,Myette Cote 2018 1,
+Q30,diet comparison,dense,yes,1,6,1,1.0,0.167,1,0.667,0.333,1,0.6,0.5,Myette Cote 2018 1,0.846
+Q30,diet comparison,hybrid,yes,1,6,1,1.0,0.167,1,0.667,0.333,1,0.6,0.5,Myette Cote 2018 1,0.846
+Q31,diet comparison,bm25,yes,1,6,1,1.0,0.167,1,0.333,0.167,1,0.2,0.167,Schutte 2022 1,
+Q31,diet comparison,dense,yes,1,6,1,1.0,0.167,1,0.667,0.333,1,0.4,0.333,Schutte 2022 1,0.792
+Q31,diet comparison,hybrid,yes,1,6,1,1.0,0.167,1,0.333,0.167,1,0.4,0.333,Schutte 2022 1,0.792
+Q32,out-of-corpus,bm25,no,,0,,,,,,,,,,Lu 2024 16,
+Q32,out-of-corpus,dense,no,,0,,,,,,,,,,Lu 2024 16,0.729
+Q32,out-of-corpus,hybrid,no,,0,,,,,,,,,,Lu 2024 16,0.729
+Q33,out-of-corpus,bm25,no,,0,,,,,,,,,,Lowe 2020 2,
+Q33,out-of-corpus,dense,no,,0,,,,,,,,,,Liu 2022 1,0.671
+Q33,out-of-corpus,hybrid,no,,0,,,,,,,,,,Liu 2022 2,0.656
+Q34,out-of-corpus,bm25,no,,0,,,,,,,,,,Li 2022 14,
+Q34,out-of-corpus,dense,no,,0,,,,,,,,,,Li 2022 4,0.789
+Q34,out-of-corpus,hybrid,no,,0,,,,,,,,,,Li 2022 4,0.789
+Q35,out-of-corpus,bm25,no,,0,,,,,,,,,,Myette Cote 2018 3,
+Q35,out-of-corpus,dense,no,,0,,,,,,,,,,Gardner 2022 2,0.699
+Q35,out-of-corpus,hybrid,no,,0,,,,,,,,,,Myette Cote 2018 6,0.661
+Q36,out-of-corpus,bm25,no,,0,,,,,,,,,,Lu 2024 18,
+Q36,out-of-corpus,dense,no,,0,,,,,,,,,,Gardner 2022 11,0.665
+Q36,out-of-corpus,hybrid,no,,0,,,,,,,,,,Gardner 2022 11,0.665
